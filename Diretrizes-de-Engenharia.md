@@ -1,22 +1,28 @@
+# Diretrizes de Engenharia
+`💡 Summarize your team's approach to engineering here.`
 
-# Filosofia de Garantia de Qualidade
-`💡 Este tópico expõe os processos utilizados por nossa equipe para a garantia de qualidade a fim de entregar um produto de software livre de bugs.`
+## History
 
-Escreva sobre sua abordagem de controle de qualidade e por que ela é fundamental para o sucesso.
+Notes about how the current codebase evolved.
 
-# Processos
+## Patterns to follow
 
-### Fazendo alterações no código
+- List patterns that engineers should follow here.
+- You can create `inline code snippets` with the shortcut `cmd/ctrl + e`.
+- 
 
-- Teste os PRs rigorosamente antes de solicitar uma revisão.
-- Inclua casos de teste que você verificou em sua descrição de RP.
+## Code samples
 
-### Revisão do código
+Add code blocks for common snippets. Type `/code` and press `enter`. Choose the language you're using from the dropdown at the bottom right corner. Hover to copy with one click.
 
-- Se a mudança for substancial e voltada para o usuário, puxe o galho para baixo.
-- Teste para casos (particularmente casos extremos) que o autor de RP pode ter perdido.
+```jsx
+var a = 1;
+while (a <= 10) {
+    document.write(a + "<br />");
+    a++;
+}
+```
 
-### Garantia de Qualidade
+## Further Reading
 
-- Veja a lista de itens que serão lançados no dia seguinte.
-- Vá para baixo na lista um por um e teste completamente as alterações.
+Check out this [Notion guide](https://www.notion.so/notion/Notion-editor-101-create-and-edit-68c7c67047494fdb87d50185429df93e) to learn about more ways to create content.
