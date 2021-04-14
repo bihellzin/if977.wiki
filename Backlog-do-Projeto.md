@@ -1,0 +1,3 @@
+`💡 Neste tópico traremos uma exposição da organização de nossas atividades.`
+
+![Kanban](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/bbb22d85-7528-41fd-a24f-9a6a65866bad/trello.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210414%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210414T225345Z&X-Amz-Expires=86400&X-Amz-Signature=9187ded61352d73bda0e9909620e45e050ebccfcaaf77fecc9d12347fc89e189&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22trello.png%22)
