@@ -2,7 +2,7 @@
 
 ## Guia e Processos
 ### [🚜 Sobre](https://github.com/bihellzin/if977/wiki/Sobre-o-jogo)
-### [🕹️ Protótipo](https://github.com/bihellzin/if977/wiki/Protótipo)
+### [🕹️ Protótipo](https://github.com/bihellzin/if977/wiki/Prototipo)
 ### [🤖 Diretrizes de Engenharia](https://github.com/bihellzin/if977/wiki/Diretrizes-de-Engenharia)
 ### [🖥️ Garantia de Qualidade](https://github.com/bihellzin/if977/wiki/Garantia-de-Qualidade)
 ### [🔄 Como Construímos o Jogo](https://github.com/bihellzin/if977/wiki/Como-Construímos-o-Jogo)
