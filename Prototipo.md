@@ -1,5 +1,3 @@
-# Prototipação
-
 `💡 Esta página abordará o processo de prototiação do 30 Secongs - quais ferramentas utilizamos, quais foram nossas influências - e trará algumas imagens do que poderá ser o jogo quando pronto.`
 
 ## Do que se trata?
