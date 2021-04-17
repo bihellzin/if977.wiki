@@ -2,7 +2,7 @@
 
 ## Do que se trata?
 
-De maneira geral, é a atividade cujo objetivo é criar versões incompletas de um produto de software o qual está a ser desenvolvido. Como não é uma versão 100% fidedigna à versão final, apresenta-se como uma excelente solução para simulações de aspectos específicos de um produto final.
+De maneira geral, [Prototipação](https://engsoftmoderna.info/cap3.html) é a atividade cujo objetivo é criar versões incompletas de um produto de software o qual está a ser desenvolvido, após a coleta e validação de requisitos. Como não é uma versão 100% fidedigna à versão final, apresenta-se como uma excelente solução para simulações de aspectos específicos de um produto final.
 
 ## Influências
 
