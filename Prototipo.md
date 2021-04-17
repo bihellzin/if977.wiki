@@ -15,8 +15,21 @@ De maneira geral, [Prototipação](https://engsoftmoderna.info/cap3.html) é a a
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/figma.PNG" alt="Figma" height="200px"/>
 
+
 - Utilizamos a [Figma](https://www.figma.com/), uma excelente ferramenta de prototipação, com muitas funcionalidades gratuitas. 
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/1tela30secongs.PNG" alt="30secongs1" height="500px"/>
+## Telas do Protótipo
 
+- Tela de Login
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/1tela30secongs.PNG" alt="30secongs1" height="400px"/>
+
+- Lobby
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/2tela30secongs.PNG" alt="30secongs1" height="400px"/>
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/3tela30secongs.PNG" alt="30secongs1" height="400px"/>
+
+- Partida
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/4tela30secongs.PNG" alt="30secongs1" height="400px"/>
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/5tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
