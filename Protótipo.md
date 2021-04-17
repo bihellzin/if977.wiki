@@ -1,0 +1,1 @@
+[[images/1tela30secongs.PNG]]
