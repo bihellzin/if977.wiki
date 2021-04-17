@@ -5,7 +5,7 @@
 ### [🕹️ Protótipo](https://github.com/bihellzin/if977/wiki/Protótipo)
 ### [🤖 Diretrizes de Engenharia](https://github.com/bihellzin/if977/wiki/Diretrizes-de-Engenharia)
 ### [🖥️ Garantia de Qualidade](https://github.com/bihellzin/if977/wiki/Garantia-de-Qualidade)
-### [🔄 Processos de Software](https://github.com/bihellzin/if977/wiki/Processos-de-Software)
+### [🔄 Como Construímos o Jogo](https://github.com/bihellzin/if977/wiki/Como-Construímos-o-Jogo)
 ### [📅 Backlog do Projeto](https://github.com/bihellzin/if977/wiki/Backlog-do-Projeto)
 ### [🖥️ Comandos Úteis](https://github.com/bihellzin/if977/wiki/Comandos-Úteis)
 ### [🙋‍♂️ Equipe](https://github.com/bihellzin/if977/wiki/Equipe)
