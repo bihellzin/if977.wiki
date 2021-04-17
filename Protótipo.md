@@ -1,1 +1,23 @@
-[[images/1tela30secongs.PNG]]
+# Prototipação
+
+`💡 Esta página abordará o processo de prototiação do 30 Secongs - quais ferramentas utilizamos, quais foram nossas influências - e trará algumas imagens do que poderá ser o jogo quando pronto.`
+
+## Do que se trata?
+
+De maneira geral, é a atividade cujo objetivo é criar versões incompletas de um produto de software o qual está a ser desenvolvido. Como não é uma versão 100% fidedigna à versão final, apresenta-se como uma excelente solução para simulações de aspectos específicos de um produto final.
+
+## Influências
+
+- [Gartic](https://gartic.com.br/)
+- [StopotS](https://stopots.com/pt/)
+- [SongTrivia2](https://songtrivia2.io/)
+- ['Boas práticas de acessibilidade da Apple'](https://developer.apple.com/design/human-interface-guidelines/accessibility/overview/introduction/)
+
+## Ferramentas
+
+[images/figma.PNG]
+
+- [Figma](https://www.figma.com/) é uma excelente ferramenta de prototipação, com muitas funcionalidades gratuitas. 
+
+[images/1tela30secongs.PNG]
+
