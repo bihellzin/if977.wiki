@@ -17,6 +17,6 @@ De maneira geral, [Prototipação](https://engsoftmoderna.info/cap3.html) é a a
 
 - Utilizamos a [Figma](https://www.figma.com/), uma excelente ferramenta de prototipação, com muitas funcionalidades gratuitas. 
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/1tela30secongs.PNG" alt="30secongs1" height="200px"/>
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/1tela30secongs.PNG" alt="30secongs1" height="500px"/>
 
 
