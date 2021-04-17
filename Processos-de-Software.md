@@ -1,4 +1,4 @@
-This page documents the development process engineers should follow at your company. Helpful for getting new employees up to speed.
+`💡 Esta página abordará os processos de produção de software utilizados pela equipe para a construção do jogo.`
 
 # 1. Create a branch off of `master`
 
