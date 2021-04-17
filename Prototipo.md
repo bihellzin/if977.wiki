@@ -23,13 +23,24 @@ De maneira geral, [Prototipação](https://engsoftmoderna.info/cap3.html) é a a
 - Tela de Login
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/1tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
+Na tela inicial, o usuário poderá escolher um nickname.
+
 - Lobby
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/2tela30secongs.PNG" alt="30secongs1" height="400px"/>
+
+No Lobby, os usuários poderão escolher salas por gênero musical, criar, ou pesquisar por, uma sala.
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/3tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
 - Partida
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/4tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
+Uma partida de uma partida terá alguns componentes como:
+- Todos os participantes da sala
+- Respostas dos Participantes
+- Cronômetro da Rodada
+- Informações mais detalhadas acerca da música
+
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/5tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
+Além das informações supracitadas, a tela da partida contará, também, com um chat de Bate-Papo.
