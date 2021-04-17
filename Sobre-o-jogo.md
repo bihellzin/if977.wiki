@@ -1,9 +1,4 @@
 # 30 Secongs
-
-Trata-se de um jogo online multiplayer no qual jogadores duelam entre si: Trechos de cerca de 30 segundos de músicas são reproduzidos e o jogadores deverão tentar adivinhar qual é a música. O vencedor? Aquele(a) jogador(a) que conseguir acertar com mais rapidez qual é a música e obtiver, ao cabo das rodadas, a maior pontuação.
-
-## Sumário
-
 <!--ts-->
 - [Sumário](#sumário)
 - [Regras](#regras)
@@ -11,6 +6,9 @@ Trata-se de um jogo online multiplayer no qual jogadores duelam entre si: Trecho
 - [Fim do jogo](#fim-do-jogo)
  <!--te-->
 
+## Sumário
+
+Trata-se de um jogo online multiplayer no qual jogadores duelam entre si: Trechos de cerca de 30 segundos de músicas são reproduzidos e o jogadores deverão tentar adivinhar qual é a música. O vencedor? Aquele(a) jogador(a) que conseguir acertar com mais rapidez qual é a música e obtiver, ao cabo das rodadas, a maior pontuação.
 
 ## Regras
 - Um jogador criará uma sala, definindo o gênero das músicas, e compartilhará o código com os demais jogadores.
