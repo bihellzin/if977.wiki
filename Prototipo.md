@@ -11,7 +11,7 @@ De maneira geral, é a atividade cujo objetivo é criar versões incompletas de 
 - [Gartic](https://gartic.com.br/)
 - [StopotS](https://stopots.com/pt/)
 - [SongTrivia2](https://songtrivia2.io/)
-- ['Boas práticas de acessibilidade da Apple'](https://developer.apple.com/design/human-interface-guidelines/accessibility/overview/introduction/)
+- [Boas práticas de acessibilidade da Apple](https://developer.apple.com/design/human-interface-guidelines/accessibility/overview/introduction/)
 
 ## Ferramentas
 
