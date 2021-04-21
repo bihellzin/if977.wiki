@@ -10,7 +10,6 @@
 
 ## Como nossas atividades foram organizadas?
 
-### Board de Atividades
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trello_1.PNG" alt="Trello" height="200px" />
 
  - Backlog --> Requisitos gerais do projeto (pode entrar a qualquer tempo no projeto)
