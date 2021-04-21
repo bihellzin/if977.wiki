@@ -17,4 +17,4 @@ Para podermos utilizar todo o poder da programação orientada à objetos que Ty
 ## PostgreSQL
 <img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/798117d5-70d9-447d-9b61-e616e2df5b8c/postgres.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210414%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210414T221631Z&X-Amz-Expires=86400&X-Amz-Signature=00de5e0c43e2d4f31e8cb0b378a0ff464353ac97b48867dd798b35f2df31c081&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22postgres.jpg%22" alt="Postgresql" height="200px" />
 
-Nos usamos Postgres para nossa base de dados. Para o guia de como começar com Postgres, verifique a esta [documetação](https://www.postgresql.org/docs/).
+Nos usamos Postgres para nossa base de dados. Para o guia de como começar com Postgres, verifique a esta [documentação](https://www.postgresql.org/docs/).

@@ -4,6 +4,9 @@
 
 ## Processos
 
+### Testes
+
+
 ### Fazendo alterações no código
 
 - Teste os PRs rigorosamente antes de solicitar uma revisão.

@@ -1,6 +1,6 @@
 `💡 Esta página abordará os processos de produção de software utilizados pela equipe para a construção do jogo.`
 
-# 1. Create a branch off of `master`
+# 1. 
 
 Name the branch with your first name pre-pended:
 `leslie/cool-feature`
