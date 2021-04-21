@@ -6,11 +6,6 @@
 
 Nas últimas semanas, estamos a passar bastante tempo em sessões, via discord, nas quais codamos juntos. Compartilhamos telas, artefatos e documentações importantes. Em algumas sessões, aproximamo-nos práticas que se aproximam da [programação em par](https://engsoftmoderna.info/cap2.html), posto que os integrantes do grupo dominam stacks diferentes, e nos ajuda a aumentar o entendimento geral sobre o código que é escrito.  
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
-
 # Ferramentas
 
 ## Github
