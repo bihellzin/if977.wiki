@@ -5,6 +5,7 @@ Dado que nosso objetivo é criar uma aplicação para rodar nos browsers dos usu
  
 ## Node
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/node.jpg" alt="Node" height="200px" />
+
 Além de ter sido escolhido por conta de sua suposta curva tranquila de aprendizado, além de juntar-se à familiaridade dos integrantes da equipe com Typescript\Javascript, estamos a utilizar o Node.js por conta de sua fantástica capacidade de manejar diversas conexões concorrentes, o que é ideal para os objetivos desta aplicação. Adicionalmente, o seu package manager, [Npm] (https://docs.npmjs.com/), apresenta-se como uma excelente fonte de templates e bibliotecas as quais podem ser incorporadas ao código, adicionando valor ao projeto.
 
 [Documentação](https://nodejs.org/en/docs/)
@@ -12,7 +13,7 @@ Além de ter sido escolhido por conta de sua suposta curva tranquila de aprendiz
 ## Express
 Estamos usando Express.Js para escrever nossas APIs de back-end. Trata-se de uma excelente alternativa para o manejo de requisições e respostas via HTTP. Outrossim, forcene também configurações extremamente úteis para a aplicação - configuração de portas, templates para a renderização da resposta etc.  
 
-[documentação](https://expressjs.com/pt-br/4x/api.html).
+[Documentação](https://expressjs.com/pt-br/4x/api.html).
 
 ## ORM
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typeorm.png" alt="TypeOrm" height="200px" />
@@ -32,4 +33,4 @@ Toda vez que inicializamos o Back-End, O Banco de Dados é acionado, de maneira 
 
 Estamos a utilizar o Postgres para nossa base de dados. 
 
-[documentação](https://www.postgresql.org/docs/).
+[Documentação](https://www.postgresql.org/docs/).
