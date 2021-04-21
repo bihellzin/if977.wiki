@@ -3,7 +3,7 @@
 - [Sumário](#sumário)
 - [Justificativa do Projeto](#justificativa)
 - [Cenário](#cenário)
-- [Regras](#regras)
+- [Regras do Jogo](#regras)
 - [Pontuação](#pontuação)
 - [Fim do jogo](#fim-do-jogo)
  <!--te-->
@@ -14,9 +14,9 @@ Trata-se de um jogo online multiplayer no qual jogadores duelam entre si: Trecho
 
 ## Justificativa do Projeto
 
-Com as limitações impostas pela [pandemia](https://covid19.who.int/), as opções de entretenimento em espaços externos sofreram um impacto de magnitude poucas vezes vista na história da humanidade. Dentro desse contexto, bombaram as opções de entretenimento "indoor", inclusive os [E-sports](https://www.geekwire.com/2021/analysis-video-game-spending-setting-records-can-industry-meet-increasing-demand/). Dessa forma, ponderamos que existia - e continua a existir - espaço para um jogo proposto nos moldes do que trazemos com este projeto. 
+Com as limitações impostas pela [pandemia](https://covid19.who.int/), as opções de entretenimento em espaços externos sofreram um impacto de magnitude poucas vezes visto na história da humanidade. Dentro desse contexto, bombaram as opções de entretenimento "indoor", inclusive os [E-sports](https://www.geekwire.com/2021/analysis-video-game-spending-setting-records-can-industry-meet-increasing-demand/). Dessa forma, ponderamos que existia - e continua a existir - espaço para um jogo proposto nos moldes do que trazemos com este projeto. 
 
-### Por que fazer o estamos a fazer?
+### Por que fazer o que estamos a fazer?
 - Ausência de jogo cuja proposta associe música e interatividade
 - Aumentar a oferta de entretenimento enquanto as pessoas estão a praticar o isolamento social
 
@@ -31,7 +31,7 @@ Com as limitações impostas pela [pandemia](https://covid19.who.int/), as opç�
 - Janela para o input das respostas
 - Janela para o chat
 
-## Regras
+## Regras do Jogo
 - Um jogador criará uma sala, definindo o gênero das músicas, e compartilhará o código com os demais jogadores.
 - A partida iniciará quando houver, ao menos, dois jogadores na sala.
 - No decorrer de cada rodada, serão reproduzidas 30 segundos de música, aleatoriamente, do gênero escolhido para a sala. Enquanto que o trecho é reproduzido, os participantes deverão escrever o nome da música.
