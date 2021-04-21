@@ -14,6 +14,11 @@ Estamos usando Express.Js para escrever nossas APIs de back-end. Para obter um g
 
 Para podermos utilizar todo o poder da programação orientada à objetos que Typescript consegue oferecer, decidimos utilizar a ideia de [Mapeamento Objeto-Relacional](https://pt.wikipedia.org/wiki/Mapeamento_objeto-relacional), a partir da qual escreveremos queries. Com o uso do [Typeorm](https://typeorm.io/#/) - o escolhemos porque pode ser utilizado com React, Node, além de dispor de funcionalidades como [Active Record](https://typeorm.io/#/active-record-data-mapper/what-is-the-active-record-pattern) e [Data Mapper](https://typeorm.io/#/active-record-data-mapper/what-is-the-data-mapper-pattern) - conseguiremos, a partir de sua compatibilidade com PostgreSQL gerar todas as estruturas em SQL das entidades da aplicação. 
 
+### Abaixo exibiremos uma demonstração de como estamos a utilizar esta ferramenta na prática
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typeorm_execution.PNG" alt="TypeOrm" height="400px"/>
+
+Toda vez que inicializamos o Back-End, O Banco de Dados é acionado, de maneira que conseguimos observar se tudo está a correr da maneira planejada.
+
 ## PostgreSQL
 <img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/798117d5-70d9-447d-9b61-e616e2df5b8c/postgres.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210414%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210414T221631Z&X-Amz-Expires=86400&X-Amz-Signature=00de5e0c43e2d4f31e8cb0b378a0ff464353ac97b48867dd798b35f2df31c081&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22postgres.jpg%22" alt="Postgresql" height="200px" />
 
