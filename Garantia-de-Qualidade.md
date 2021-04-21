@@ -18,9 +18,15 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/testing_routine.PNG" alt="testing_routine" height="300px" />
 
+- Rotina de testes automatizados
+
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/test_error.PNG" alt="test_error" height="300px" />
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/tests_3.PNG" alt="tests" height="300px" />
+- Alguns casos de teste falharam nesta execução
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/tests_3.PNG" alt="" height="300px" />
+
+- Mais uma execução da rotina de testes
 
 ### Testes Unitários
 
