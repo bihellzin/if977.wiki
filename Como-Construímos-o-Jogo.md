@@ -12,7 +12,7 @@ Nas últimas semanas, estamos a passar bastante tempo em sessões, via discord, 
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/testes_30secongs.png" alt="Vs code" height="500px" />
 
-Todos os integrantes do grupo usam o Vs code para manipular e criar códigos. É uma ferramente excelente, relativamente simples de usar. Nas palavras de @joaomarkis:
+Todos os integrantes do grupo usam o Vs code para manipular e criar códigos. É uma ferramente excelente, relativamente simples de usar. Nas palavras de ``@joaomarkis``:
 > Meu vei, esse vscode é mama demais, até [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) tem!
 
 ## Github
