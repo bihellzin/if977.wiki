@@ -24,6 +24,7 @@ Para podermos utilizar todo o poder da programação orientada à objetos que Ty
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typeorm_execution.PNG" alt="TypeOrm" height="300px"/>
 
 
+
 Toda vez que inicializamos o Back-End, O Banco de Dados é acionado, de maneira que conseguimos observar se tudo está a correr da maneira planejada.
 
 [Documentação](https://typeorm.io/#/connection)
