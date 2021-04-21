@@ -2,10 +2,26 @@
 `💡 Este tópico abordará todas as tecnologias e práticas utilizadas para a construção do cliente da aplicação.`
 
 ## React
-<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/9d603825-f99b-4694-acd2-b3e13db2d4b9/react.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210414%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210414T220934Z&X-Amz-Expires=86400&X-Amz-Signature=4ac0c286bb06a8258dadc59fca11e7ca1139bb14669609057b3dad6ea2dd595d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22react.jpeg%22" alt="React" height="200px"/>
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/react.jpeg" alt="React" height="200px"/>
+
+Escolhemos React não só porque é uma excelente biblioteca do Javascript, mas porque possui ferramentas muito boas para a criação de UIs interativas. Mudanças nos dados são facilmente consideradas na renderização das páginas, além de tornar o código mais previsível e fácil de debugar.
+
+[Documentação](https://github.com/facebook/react)
 
 ## Typescript
-<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/037f3254-dcab-4178-a887-ae0ee9d7292f/typescript.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210414%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210414T221048Z&X-Amz-Expires=86400&X-Amz-Signature=ce826bdf0b1ce723c1a9cf3a0ba9f5abd922731edec81b807ee111d12f1c7b69&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22typescript.png%22" alt="Typescript" height="200px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
+
+Dado que nosso objetivo, de acordo com princípios estudados na disciplina de [Engenharia de Software](https://github.com/IF977/if977), é construir códigos com a menor quantidade possível de erros, debugáveis, limpos, e inteligíveis, não pensamos 2 vezes: Typescript é a solução! Como uma linguagem de programação [tipada](https://www.sitepoint.com/typing-versus-dynamic-typing/), concede-nos um arcabouço de ferramentas poderosíssimo, com o qual podemos construir uma aplicação cujos códigos são orientados à [refatoração](https://engsoftmoderna.info/cap9.html).
+
+[Documentação](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
+
+## Eslint
+Para analisarmos os códigos criados, a fim de identificar padrões problemáticos, escolhemos esta ferramenta, a qual reforça, de maneira automatizada, a consistência nos códigos criados.
+
+### Abaixo demonstramos como estamos a utilizar a ferramenta no processo de produção da aplicação:
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/eslint_test.png" alt="Eslint" height="200px" />
+
+[Documentação](https://eslint.org/docs/user-guide/getting-started)
 
 ## Guia de Estilo de Código
 Estamos a utilizar o guia de estilo de código do Airbnb's React/JSX: [airbnb/javascript](https://github.com/airbnb/javascript/tree/master/react)

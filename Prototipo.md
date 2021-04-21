@@ -20,19 +20,19 @@ De maneira geral, [Prototipação](https://engsoftmoderna.info/cap3.html) é a a
 
 ## Telas do Protótipo
 
-- Tela de Login
+### Tela de Login
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/1tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
-### Na tela inicial, o usuário poderá escolher um nickname.
+- Na tela inicial, o usuário poderá escolher um nickname.
 
-- Lobby
+### Lobby
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/2tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
-### No Lobby, os usuários poderão escolher salas por gênero musical, criar, ou pesquisar por, uma sala.
+- No Lobby, os usuários poderão escolher salas por gênero musical, criar, ou pesquisar por, uma sala.
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/3tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
-- Partida
+### Partida
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/4tela30secongs.PNG" alt="30secongs1" height="400px"/>
 
 ### Uma partida de uma partida terá alguns componentes como:
