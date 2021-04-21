@@ -23,7 +23,7 @@ Com as limitações impostas pela [pandemia](https://covid19.who.int/), as opç�
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/personas/brothers.jpg" alt="siblings" height="300px" />
 
-``Joquinha, Lila e Jacinto``
+> Joquinha, Lila e Jacinto
 
 
 
@@ -33,7 +33,7 @@ Com as limitações impostas pela [pandemia](https://covid19.who.int/), as opç�
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/personas/couple.jpg" alt="couple" height="300px" />
 
-``Pompeu, Malala e Aamir``
+> Pompeu, Malala e Aamir
 
 **Pompeu** e **Malala** são um jovem casal, residentes de Gramado, no Rio Grande do Sul, e adoram curtir a vida, enfrentar desafios e descobrir coisas novas juntos. Com a pandemia, e com um novo integrante na família, Aamir, o casal está, há bastante tempo, isolado - ambos de licença maternidade e paternidade. Pompeu adora música sertaneja e Malala não passa um dia sem escutar rap. Quando o bebê está a dormir, depois de um tempão acordado, o casal beneficiar-se-ia de alguma opção de entretenimento a qual não fosse exatamente barulhenta e envolvesse algo do que são simpaticos. Dessa forma, quando ouvíram falar do 30 Secongs, não tardaram em demonstrar interesse na aplicação. Ora, cairia como uma luva no planejamento atual deles. Assim, estão sempre a perguntar quando o jogo sairá - dizem-nos que desejam testar o quanto antes.
 
@@ -41,7 +41,7 @@ Com as limitações impostas pela [pandemia](https://covid19.who.int/), as opç�
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/personas/smilling_woman.jpg" alt="smilling_woman" height="300px" />
 
-``Vanessa``
+> Vanessa
 
 
 

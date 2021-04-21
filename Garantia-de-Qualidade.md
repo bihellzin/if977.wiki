@@ -4,11 +4,11 @@
 
 Como vimos durante a disciplina, os processos de Garantia de Qualidade de um software permitem que este chegue ao usuário final com a menor quantidade possível de bugs. Além disso, os processos supracitados buscam assegurar que o software passará por processos de refatoração e melhorias no futuro, de maneira que possa adaptar-se a novas demandas e corrigir possíveis inconsistências que porventura venham a surgir em integrações futuras. Com essas informações em mente, nosso grupo realizar alguns testes automatizados, usando [Jest](https://jestjs.io/docs/getting-started). Buscamos observar os princípios [FIRST](https://engsoftmoderna.info/cap8.html) os quais satisfazem às seguintes propriedades:
 
-- Rápidos
-- Independentes
-- Determinísticos
-- Auto-Verificáveis
-- Escritos o quanto antes
+- [x] Rápidos
+- [x] Independentes
+- [x] Determinísticos
+- [x] Auto-Verificáveis
+- [x] Escritos o quanto antes :EMOJICODE: 
 
 ## Processos
 
@@ -16,7 +16,7 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 ### Testes de Integração
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/testing_routine.PNG" alt="" height="300px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/testing_routine.PNG" alt="testing_routine" height="300px" />
 
 - Rotina de testes automatizados
 
@@ -24,7 +24,7 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 - Alguns casos de teste falharam nesta execução
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/tests_3.png" alt="" height="300px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/tests_3.png" alt="tests" height="300px" />
 
 - Mais uma execução da rotina de testes
 
@@ -38,8 +38,8 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 Abaixo elencamos um corpo de boas práticas para alterações no código:
 
-- Teste os PRs rigorosamente antes de solicitar uma revisão.
-- Inclua casos de teste que você verificou em sua descrição de RP.
+- Teste os PRs rigorosamente antes de solicitar uma revisão:exclamation:
+- Inclua casos de teste que você verificou em sua descrição de RP:exclamation:
 
 ### Revisão do código
 
@@ -54,5 +54,5 @@ Abaixo elencamos um corpo de boas práticas para assegurar a qualidade do produt
 
 - Veja a lista de itens que serão lançados no dia seguinte.
 - Vá para baixo na lista um por um e teste completamente as alterações.
-- Sempre testar funcionalidades novas
-- Comunicação ampla com os programadores 
+- Sempre testar funcionalidades novas:exclamation:
+- Comunicação ampla com os programadores:exclamation:
