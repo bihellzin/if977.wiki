@@ -9,7 +9,7 @@
 - [Formulários - Google](https://www.google.com/forms/about/)
 
 ## Como nossas atividades foram organizadas?
-
+### Quadro Scrum
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trello_1.PNG" alt="Trello" height="400px" />
 
  - Backlog --> Requisitos gerais do projeto (pode entrar a qualquer tempo no projeto)
@@ -21,3 +21,6 @@
 - Bugs --> Problemas encontrados na construção da aplicação e precisam de atenção especial
 - Testing --> Execução de testes automatizados a fim de checar possíveis defeitos nos códigos trabalhados em "Working On"
 - Done --> Atividades concluídas
+
+
+

@@ -3,6 +3,13 @@
 
 Dado que nosso objetivo é criar uma aplicação para rodar nos browsers dos usuários, 24/7, resolvemos escolher:
  
+## Typescript
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
+
+Dado que nosso objetivo, de acordo com princípios estudados na disciplina de [Engenharia de Software](https://github.com/IF977/if977), é construir códigos com a menor quantidade possível de erros, debugáveis, limpos, e inteligíveis, não pensamos 2 vezes: Typescript é a solução! Como uma linguagem de programação [tipada](https://www.sitepoint.com/typing-versus-dynamic-typing/), concede-nos um arcabouço de ferramentas poderosíssimo, com o qual podemos construir uma aplicação cujos códigos são orientados à [refatoração](https://engsoftmoderna.info/cap9.html).
+
+[Documentação](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
+
 ## Node
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/node.jpg" alt="Node" height="200px" />
 
