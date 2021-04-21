@@ -16,7 +16,7 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 ### Testes de Integração
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/testing_routine.PNG" alt="testing_routine" height="300px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/testing_routine.PNG" alt="" height="300px" />
 
 - Rotina de testes automatizados
 
