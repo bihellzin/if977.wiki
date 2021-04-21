@@ -5,4 +5,4 @@ Adequamos a configuração do servidor para ser monorepo - assim como está no G
 ## Algumas imagens referentes ao deploy:  
 <img src="https://cdn.discordapp.com/attachments/804108994272559168/834519177896919050/unknown.png" height="500px">
 
-<img src="https://cdn.discordapp.com/attachments/804108994272559168/834519404728942642/unknown.png" height="465px" >
+<img src="https://cdn.discordapp.com/attachments/804108994272559168/834519404728942642/unknown.png" height="467px" >
