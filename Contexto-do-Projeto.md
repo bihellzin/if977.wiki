@@ -1,3 +1,5 @@
+`💡 Esta página abordará alguns dos tópicos gerais do projeto.`
+
 ## Justificativa do Projeto
 
 Com as limitações impostas pela [pandemia](https://covid19.who.int/), as opções de entretenimento em espaços externos sofreram um impacto de magnitude poucas vezes visto na história da humanidade. Dentro desse contexto, bombaram as opções de entretenimento "indoor", inclusive os [E-sports](https://www.geekwire.com/2021/analysis-video-game-spending-setting-records-can-industry-meet-increasing-demand/). Dessa forma, ponderamos que existia - e continua a existir - espaço para um jogo proposto nos moldes do que trazemos com este projeto. 

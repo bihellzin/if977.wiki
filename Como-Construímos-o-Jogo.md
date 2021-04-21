@@ -1,25 +1,30 @@
 `💡 Esta página abordará os processos de produção de software utilizados pela equipe para a construção do jogo.`
 
-# 1. 
+# Programação em Grupo
 
-Name the branch with your first name pre-pended:
-`leslie/cool-feature`
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trabalho_discord_2.png" alt="Trabalho_discord" height="300px" />
 
-# 2. Writing code
+Nas últimas semanas, estamos a passar bastante tempo em sessões, via discord, nas quais codamos juntos. Compartilhamos telas, artefatos e documentações importantes. Em algumas sessões, aproximamo-nos práticas que se aproximam da [programação em par](https://engsoftmoderna.info/cap2.html), posto que os integrantes do grupo dominam stacks diferentes, e nos ajuda a aumentar o entendimento geral sobre o código que é escrito.  
 
-You can link to other pages in your workspace in a couple ways:
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/typescript.png" alt="Typescript" height="200px" />
 
-- Type `/link`, press `enter`, and type the name of the page you want. This creates a link like this one:
+# Ferramentas
 
-[Engineering Guidelines](https://www.notion.so/Engineering-Guidelines-d4adcfba7888488e81d0768deca5116d)
+## Github
 
-- To create a link inline, type `@` followed by the title of the page, then press `enter`. The result looks like this: [Engineering Guidelines](https://www.notion.so/Engineering-Guidelines-d4adcfba7888488e81d0768deca5116d)
+Com o github, conseguimos armazenar toda a infraestrutura criada para a aplicação - códigos, imagens, definições. Conseguimos, também, coletar algumas métricas, as quais nos ajudam a manter o controle de como o repositório é acessado e compreender como os integrantes da equipe estão a contribuir para o projeto.
 
-# 3. Create a pull request on Github
+### Frequência de Adição Exclusão de códigos em um período de tempo
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/github/code_frequency_git.PNG" alt="Code_frequency" height="300px" />
 
-Include the Notion task link in your PR description. 
+### Quantidade de Commits, feito por quem, no último mês
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/github/Pulse.PNG" alt="pulse" height="300px" />
 
-# 4. Submit for review
+### Quantiade de clones no último mês
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/github/git_clones.PNG" alt="clone" height="300px" />
 
-- Assign the task in Notion to the appropriate reviewer.
-- You can always tag a person on a Notion page by typing `@` followed by their name.
+### Visitas ao repositório
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/github/visitors_git.PNG" alt="visitors" height="300px" />
