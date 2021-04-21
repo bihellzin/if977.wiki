@@ -4,6 +4,8 @@
 
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trabalho_discord_2.PNG" alt="Trabalho_discord" height="300px" />
 
+> Tem que ter a musiquinha :joy::joy:
+
 Nas últimas semanas, estamos a passar bastante tempo em sessões, via discord, nas quais codamos juntos. Compartilhamos telas, artefatos e documentações importantes. Em algumas sessões, aproximamo-nos práticas que se aproximam da [programação em par](https://engsoftmoderna.info/cap2.html), posto que os integrantes do grupo dominam stacks diferentes, e nos ajuda a aumentar o entendimento geral sobre o código que é escrito.  
 
 # Ferramentas
