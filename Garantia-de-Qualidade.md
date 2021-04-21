@@ -24,7 +24,7 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 - Alguns casos de teste falharam nesta execução
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/tests_3.PNG" alt="" height="300px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/tests_3.png" alt="" height="300px" />
 
 - Mais uma execução da rotina de testes
 
