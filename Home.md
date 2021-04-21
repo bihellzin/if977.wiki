@@ -1,7 +1,7 @@
 # 30 Secongs
 
 ## Guia e Processos
-### [🚜 Sobre](https://github.com/bihellzin/if977/wiki/Sobre-o-jogo)
+### [🚜 Sobre o Jogo](https://github.com/bihellzin/if977/wiki/Sobre-o-jogo)
 ### [🕹️ Protótipo](https://github.com/bihellzin/if977/wiki/Prototipo)
 ### [🤖 Diretrizes de Engenharia](https://github.com/bihellzin/if977/wiki/Diretrizes-de-Engenharia)
 ### [🖥️ Garantia de Qualidade](https://github.com/bihellzin/if977/wiki/Garantia-de-Qualidade)
