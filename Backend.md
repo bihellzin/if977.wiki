@@ -6,7 +6,7 @@ Dado que nosso objetivo é criar uma aplicação para rodar nos browsers dos usu
 ## Node
 <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/node.jpg" alt="Node" height="200px" />
 
-Além de ter sido escolhido por conta de sua suposta curva tranquila de aprendizado, além de juntar-se à familiaridade dos integrantes da equipe com Typescript\Javascript, estamos a utilizar o Node.js por conta de sua fantástica capacidade de manejar diversas conexões concorrentes, o que é ideal para os objetivos desta aplicação. Adicionalmente, o seu package manager, [Npm] (https://docs.npmjs.com/), apresenta-se como uma excelente fonte de templates e bibliotecas as quais podem ser incorporadas ao código, adicionando valor ao projeto.
+Além de ter sido escolhido por conta de sua suposta curva tranquila de aprendizado, além de juntar-se à familiaridade dos integrantes da equipe com Typescript\Javascript, estamos a utilizar o Node.js por conta de sua fantástica capacidade de manejar diversas conexões concorrentes, o que é ideal para os objetivos desta aplicação. Adicionalmente, o seu package manager, [Npm](https://docs.npmjs.com/), apresenta-se como uma excelente fonte de templates e bibliotecas as quais podem ser incorporadas ao código, adicionando valor ao projeto.
 
 [Documentação](https://nodejs.org/en/docs/)
 
