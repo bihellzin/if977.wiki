@@ -19,7 +19,7 @@ Dado que nosso objetivo, de acordo com princípios estudados na disciplina de [E
 Para analisarmos os códigos criados, a fim de identificar padrões problemáticos, escolhemos esta ferramenta, a qual reforça, de maneira automatizada, a consistência nos códigos criados.
 
 ### Abaixo demonstramos como estamos a utilizar a ferramenta no processo de produção da aplicação:
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/eslint_test.png" alt="Eslint" height="200px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/eslint_test.PNG" alt="Eslint" height="200px" />
 
 [Documentação](https://eslint.org/docs/user-guide/getting-started)
 
