@@ -10,13 +10,13 @@
 
 ## Como nossas atividades foram organizadas?
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trello_1.PNG" alt="Trello" height="380px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trello_1.PNG" alt="Trello" height="400px" />
 
  - Backlog --> Requisitos gerais do projeto (pode entrar a qualquer tempo no projeto)
  - Sprint Backlog --> Atividades as quais serão incluídas nas próximas sprints
  - Working on --> Atividades as quais estão a ser executadas na sprint atual
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trello_3.PNG" alt="Trello" height="380px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trello_3.PNG" alt="Trello" height="400px" />
 
 - Bugs --> Problemas encontrados na construção da aplicação e precisam de atenção especial
 - Testing --> Execução de testes automatizados a fim de checar possíveis defeitos nos códigos trabalhados em "Working On"
