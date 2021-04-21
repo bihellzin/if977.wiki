@@ -1,3 +1,22 @@
 `💡 Neste tópico traremos uma exposição da organização de nossas atividades.`
 
-![Kanban](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/bbb22d85-7528-41fd-a24f-9a6a65866bad/trello.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210414%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210414T225345Z&X-Amz-Expires=86400&X-Amz-Signature=9187ded61352d73bda0e9909620e45e050ebccfcaaf77fecc9d12347fc89e189&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22trello.png%22)
+## Ambiente & Ferramentas
+- 100% Remoto
+- [Google Meet](https://apps.google.com/meet/)
+- [Discord](https://discord.com/)
+- [Trello](https://trello.com/en)
+- [Github](https://github.com/)
+- [Formulários - Google](https://www.google.com/forms/about/)
+
+## Como nossas atividades foram organizadas?
+
+### Divisão
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trello_1.PNG" alt="Trello" height="200px" />
+ - Backlog --> Requisitos gerais do projeto (pode entrar a qualquer tempo no projeto)
+ - Sprint Backlog --> Atividades as quais serão incluídas nas próximas sprints
+ - Working on --> Atividades as quais estão a ser executadas na sprint atual
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/trello_3.PNG" alt="Trello" height="200px" />
+- Bugs --> Problemas encontrados na construção da aplicação e precisam de atenção especial
+- Testing --> Execução de testes automatizados a fim de checar possíveis defeitos nos códigos trabalhados em "Working On"
+- Done --> Atividades concluídas
