@@ -105,7 +105,7 @@ No decorrer dos últimos 2 meses, nosso grupo botou a mão na massa e empenhou-s
 
 - Pontos Positivos
  
-     <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/positivos.gif" alt="Genre_Test" height="250px" />
+     <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/positivos.gif" alt="Genre_Test" height="450px" />
 
     - Programação em Par
     - Live-Share do Vs Code
