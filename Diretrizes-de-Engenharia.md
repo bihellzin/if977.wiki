@@ -104,15 +104,15 @@ A fim de que nosso código fique o mais padronizado possível, facilitando sua a
 No decorrer dos últimos 2 meses, nosso grupo botou a mão na massa e empenhou-se para construir um software legal, cativante e funcional, o qual, no futuro - esperamos -, será utilizado por milhares de usuários. Nesse processo, aprendemos, erramos, identificamos problemas e soluções, refletimos acerca da necessidade de utilizarmos uma tecnologia `X` a utilizarmos a tecnologia `Y`, em conjunto com a aplicação de técnicas estudas na disciplina de [Engenharia de Software](https://github.com/IF977/if977). Como resultado de todo esse trabalho prático e reflexivo, pudemos extrair algumas conclusões, as quais formam este tópico - as [lições aprendidas](https://www.pmi.org/learning/library/lessons-learned-next-level-communicating-7991) são extremamente importantes para qualquer projeto, posto que, no caso de sua ausência, nossa equipe estará fadada a repetir os mesmos erros cometidos aqui, em projetos futuros, e os acertos cometidos aqui poderão igualmente ser esquecidos. Abaixo traremos algumas questiúnculas sobre as quais nos debruçamos. 
 
 - Pontos Positivos
+ 
+     <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/positivos.gif" alt="Genre_Test" height="250px" />
 
-```jsx
-var a = 1;
-while (a <= 10) {
-    document.write(a + "<br />");
-    a++;
-}
-```
+    - Programação em Par
+    - Live-Share do Vs Code
+    - Modularização do Projeto
+    - Projeto Desafiador
 
-## Further Reading
 
-Check out this [Notion guide](https://www.notion.so/notion/Notion-editor-101-create-and-edit-68c7c67047494fdb87d50185429df93e) to learn about more ways to create content.
+- Pontos Negativos
+
+
