@@ -34,7 +34,7 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 - Estamos a testar alguns módulos do controller "room"
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/genre_test_jest.PNG" alt="Genre_Test" height="250px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/genre_test_jest.PNG" alt="Genre_Test" height="220px" />
 
 - Teste do Modelo Sala
 
