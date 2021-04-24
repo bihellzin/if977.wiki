@@ -115,11 +115,11 @@ No decorrer dos últimos 2 meses, nosso grupo botou a mão na massa e empenhou-s
 
 - Pontos Negativos
 
-    <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/negativos.gif" alt="Genre_Test" height="480px" />
+    <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/negativos.gif" alt="Genre_Test" height="470px" />
 
     - Mal Gerenciamento das Branches (Fizemos todos os commits na Master)
     - Começamos a Trabalhar no Projeto relativamente tarde
     - Má definição das Competências (Não se tinha uma definição rigorosa de quem ficaria no Back ou Front-End)
     - Subestimamos a Complexidade do Projeto
 
-# Como Tomamos as Decisões Importantes para o Projeto
+# Como Tomamos as Decisões Importantes do Projeto
