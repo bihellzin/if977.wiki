@@ -101,7 +101,9 @@ A fim de que nosso código fique o mais padronizado possível, facilitando sua a
 
 # Lições Aprendidas
 
-No decorrer dos últimos 2 meses, nosso grupo botou a massa, empenhou-se para construir um software legal, cativante e funcional, e, nesse processo, aprendemos, erramos, identificamos problemas e soluções
+No decorrer dos últimos 2 meses, nosso grupo botou a mão na massa e empenhou-se para construir um software legal, cativante e funcional, o qual, no futuro - esperamos -, será utilizado por milhares de usuários. Nesse processo, aprendemos, erramos, identificamos problemas e soluções, refletimos acerca da necessidade de utilizarmos uma tecnologia `X` a utilizarmos a tecnologia `Y`, em conjunto com a aplicação de técnicas estudas na disciplina de [Engenharia de Software](https://github.com/IF977/if977). Como resultado de todo esse trabalho prático e reflexivo, pudemos extrair algumas conclusões, as quais formam este tópico - as [lições aprendidas](https://www.pmi.org/learning/library/lessons-learned-next-level-communicating-7991) são extremamente importantes para qualquer projeto, posto que, no caso de sua ausência, nossa equipe estará fadada a repetir os mesmos erros cometidos aqui, em projetos futuros, e os acertos cometidos aqui poderão igualmente ser esquecidos. Abaixo traremos algumas questiúnculas sobre as quais nos debruçamos. 
+
+- Pontos Positivos
 
 ```jsx
 var a = 1;
