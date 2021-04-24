@@ -30,11 +30,11 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 ### Testes Unitários
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/test_room_controller.png" alt="tests_unitarios" height="300px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/test_room_controller.png" alt="tests_unitarios" height="250px" />
 
 - Estamos a testar alguns módulos do controller "room"
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/genre_test_jest.PNG" alt="Genre_Test" height="220px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/genre_test_jest.PNG" alt="Genre_Test" height="200px" />
 
 - Teste do Modelo Sala
 
