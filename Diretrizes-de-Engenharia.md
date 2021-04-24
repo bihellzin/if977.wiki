@@ -115,4 +115,4 @@ No decorrer dos últimos 2 meses, nosso grupo botou a mão na massa e empenhou-s
 
 - Pontos Negativos
 
-
+    <img src="https://github.com/bihellzin/if977/blob/master/wiki_images/negativos.gif" alt="Genre_Test" height="450px" />
