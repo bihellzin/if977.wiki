@@ -34,6 +34,18 @@ Como vimos durante a disciplina, os processos de Garantia de Qualidade de um sof
 
 - Estamos a testar alguns módulos do controller "room"
 
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/genre_test_jest.PNG" alt="Genre_Test" height="300px" />
+
+- Teste do Modelo Sala
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/music_test_jest.PNG" alt="Genre_Test" height="300px" />
+
+- Teste do módulo Música
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/room_owner_test_jest.PNG" alt="Genre_Test" height="300px" />
+
+- Teste de consistência da sala: cada e toda sala deverá ter um owner
+
 ### Fazendo alterações no código
 
 Abaixo elencamos um corpo de boas práticas para alterações no código:
