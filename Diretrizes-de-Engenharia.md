@@ -99,16 +99,9 @@ A fim de que nosso código fique o mais padronizado possível, facilitando sua a
         const roomRepository = getRepository(Room);
         ```
 
+# Lições Aprendidas
 
-## Patterns to follow
-
-- List patterns that engineers should follow here.
-- You can create `inline code snippets` with the shortcut `cmd/ctrl + e`.
-- 
-
-## Code samples
-
-Add code blocks for common snippets. Type `/code` and press `enter`. Choose the language you're using from the dropdown at the bottom right corner. Hover to copy with one click.
+No decorrer dos últimos 2 meses, nosso grupo botou a massa, empenhou-se para construir um software legal, cativante e funcional, e, nesse processo, aprendemos, erramos, identificamos problemas e soluções
 
 ```jsx
 var a = 1;
