@@ -144,6 +144,7 @@ Quando iniciamos o projeto, algumas discussões ocorreram via [Whatsapp](https:/
     <br />
 
     Na escolha das ferramentas de programação, decidimos usar o estado da arte das stacks - `Typescript`, com `Node` no Back-End e `React` no Front-End; Controle de versionamento com `Git`. O que motivou essas escolhas foi o atual nível de familiaridade dos membros da equipe - quase todos os membros trabalham com uma ou mais tecnologias presentes na stack adotada. O framework de `testes`, o `banco de dados` e o `Orm` foi sugerido por @KaesarZ o qual guiou os demais integrantes da equipe na sua adoção e implementação. 
+<br />
 
 - *Definição dos papéis dos integrantes da equipe*
 
@@ -161,6 +162,7 @@ Quando iniciamos o projeto, algumas discussões ocorreram via [Whatsapp](https:/
 - *Quais os indicadores serão adotados para medir a performance do protótipo e quais as metas para cada indicador?*
 
     - Escolhemos 5 indicadores: 
+
         - Satisfação dos usuários: após a jogatina deveram ser capturados o feedback de satisfação do usuário. A meta de satisfação será 4 em uma escala de 1 a 5.
 
         - Tempo resposta da aplicação: o tempo de carregamento das páginas da aplicação. A meta de tempo resposta da aplicação é de 100ms.
@@ -168,3 +170,11 @@ Quando iniciamos o projeto, algumas discussões ocorreram via [Whatsapp](https:/
         - Taxa de correção de erros encontrados: a relação entre a quantidade de erros corrigidos em razão a quantidade de erros encontrados. A meta de taxa de correção de erros encontrados é de 99%.
 
         - A taxa de cobertura de testes: a relação entre códigos produzidos e códigos executados durante o teste. A meta de cobertura de testes será de 80%.
+<br />
+
+- *Quais os próximos passos?*
+
+    <br />
+    Após o término da criação e construção do protótipo, decidimos sondar alguns usuários, de maneira que pudéssemos extrair possíveis melhorias e coletar informações acerca de suas experiências com a aplicação. Por meio de formulários no Google, pudemos captar o que acharam do design da aplicação, quais os aspectos consideraram positivos, quais negativos, a fim de conseguirmos amadurecer o ecossistema do négocio proposto. Na última semana da disciplina, testamos a jogabilidade do MVP com alguns usuários, e pudemos captar alguns pontos de acerto e erro, sob a perspectiva do usuário final.
+
+<br />
