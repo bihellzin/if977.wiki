@@ -11,6 +11,14 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
     <br />
     A comunicação ocorre por meio de requisições `HTTP`, via `REST`. Um arquivo Json carregará as informações necessárias para as requisições e respostas. Por último, os eventos são sincronizados via socket.
 
+## Modelo Conceitual do Banco de Dados
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/Modelo_Conceitual_30secongs.png" alt="testing_routine" height="350px" />
+
+## Modelo Lógico do Banco de Dados
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/Modelo_Logico_30secongs.png" alt="testing_routine" height="350px" />
+
 ## Autenticação
 
 ### URI: https://thirtysecongs-api.herokuapp.com/auth
