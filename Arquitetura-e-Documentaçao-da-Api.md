@@ -1,6 +1,15 @@
-`💡 Este tópico fará uma exposição da estrutura dos jsons retornados nos processos de requisição e resposta para os principais módulos da aplicação.`
+`💡 Este tópico fará uma exposição da arquitetura da aplicação e da estrutura dos jsons retornados nos processos de requisição e resposta para os principais módulos da aplicação.`
 
-Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome uma [API](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces) [Rest](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm). Abaixo buscamos mostrar como está organizado um [json](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) nas fases de requisição e resposta de alguns módulos da aplicação. Escolhemos este padrão de arquitetura por sua rapidez e escalabilidade.   
+Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome uma [API](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces) [Rest](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm). Abaixo mostraremos a maneira com que está estruturada a arquitetura da aplicação e organizado um [json](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) nas fases de requisição e resposta de alguns módulos da aplicação. Escolhemos este padrão de arquitetura por sua rapidez e escalabilidade.   
+
+## Arquitetura da Aplicação
+
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/arquitetura_30secongs.png" alt="testing_routine" height="250px" />
+
+- *Como o Back-end e o Front-end se comunicam?*
+
+    <br />
+    A comunicação ocorre por meio de requisições Http, via Rest. Um arquivo Json é o formato escolhido para as requisições e respostas. Por último, os eventos são sincronizados via socket.
 
 ## Autenticação
 
