@@ -17,7 +17,7 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 
 ## Modelo Lógico do Banco de Dados
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/Modelo_Logico_30secongs.png" alt="testing_routine" height="380px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/Modelo_Logico_30secongs.png" alt="testing_routine" height="360px" />
 
 ## Autenticação
 
