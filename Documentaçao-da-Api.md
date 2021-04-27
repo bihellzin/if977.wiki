@@ -1,6 +1,6 @@
 `💡 Este tópico fará uma exposição da estrutura dos jsons retornados nos processos de requisição e resposta para os principais módulos da aplicação.`
 
-Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome uma [API](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces) [Restful](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm). Abaixo buscamos mostrar como está organizado um [json](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) nas fases de requisição e resposta de alguns módulos da aplicação. Escolhemos este padrão de arquitetura por sua rapidez e escalabilidade.  
+Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome uma [API](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces) [Rest](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm). Abaixo buscamos mostrar como está organizado um [json](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) nas fases de requisição e resposta de alguns módulos da aplicação. Escolhemos este padrão de arquitetura por sua rapidez e escalabilidade.  
 
 ## Autenticação
 
