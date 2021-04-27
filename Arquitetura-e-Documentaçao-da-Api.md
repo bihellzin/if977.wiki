@@ -4,7 +4,7 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 
 ## Arquitetura da Aplicação
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/arquitetura_30secongs.png" alt="testing_routine" height="250px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/arquitetura_30secongs.png" alt="testing_routine" height="450px" />
 
 - *Como o Back-end e o Front-end se comunicam?*
 
