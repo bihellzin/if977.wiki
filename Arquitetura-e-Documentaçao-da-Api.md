@@ -13,11 +13,11 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 
 ## Modelo Conceitual do Banco de Dados
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/Modelo_Conceitual_30secongs.png" alt="testing_routine" height="350px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/Modelo_Conceitual_30secongs.png" alt="testing_routine" height="400px" />
 
 ## Modelo Lógico do Banco de Dados
 
-<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/Modelo_Logico_30secongs.png" alt="testing_routine" height="350px" />
+<img src="https://github.com/bihellzin/if977/blob/master/wiki_images/Modelo_Logico_30secongs.png" alt="testing_routine" height="400px" />
 
 ## Autenticação
 
