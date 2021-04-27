@@ -4,6 +4,7 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 
 ## Autenticação
 
+### Endpoint: https://thirtysecongs-api.herokuapp.com/auth
 - Requisição
 
 ```jsonc
@@ -56,6 +57,8 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 ```
 
 ## Listar Gêneros
+
+### Endpoint: https://thirtysecongs-api.herokuapp.com/genre?offset=0&limit=25
 
 - Requisição
 
@@ -116,6 +119,7 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 
 ## Criar Salas
 
+### Endpoint: https://thirtysecongs-api.herokuapp.com/room
 
 - Requisição
 
@@ -174,6 +178,8 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 ```
 
 ## Mandar Mensagens em uma Sala
+
+### Endpoint: https://thirtysecongs-api.herokuapp.com/message
 
 - Requisição
 
@@ -239,6 +245,8 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 ```
 
 ## Mandar Mensagens Respostas em uma Sala
+
+### Endpoint: https://thirtysecongs-api.herokuapp.com/play
 
 - Requisição
 
@@ -317,6 +325,8 @@ Como uma decisão arquitetural, decidimos criar uma aplicação a qual consome u
 ```
 
 ## Placar da Sala
+
+### Endpoint: https://thirtysecongs-api.herokuapp.com/user?roomId=2
 
 - Requisição
 
